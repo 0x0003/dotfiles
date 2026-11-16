@@ -110,7 +110,7 @@ transfers:
             megabytes: ~
             failures: 30
     blacklisted:
-      members: []
+      members: [{{ decrypt (include "secrets/slskd-blacklisted-members.age") | trim }}]
       patterns: []
       cidrs: []
     user_defined:
