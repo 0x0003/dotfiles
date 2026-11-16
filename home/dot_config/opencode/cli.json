@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "chez"
+  },
+  "diffs": {
+    "wrap": "word"
+  },
+  "prompt": {
+    "editor": true
+  },
+  "session": {
+    "sidebar": "hide",
+    "scrollbar": false,
+    "thinking": "show"
+  },
+  "animations": false,
+  "tabs": {
+    "mode": "off"
+  }
+}
